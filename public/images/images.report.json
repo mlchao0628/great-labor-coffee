@@ -1,0 +1,317 @@
+[
+  {
+    "name": "hero-cafe",
+    "file": "hero-cafe-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 54672,
+    "source": "https://images.pexels.com/photos/35518412/pexels-photo-35518412.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "hero-cafe",
+    "file": "hero-cafe-1920.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 137436,
+    "source": "https://images.pexels.com/photos/35518412/pexels-photo-35518412.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "drink-salted-caramel-latte",
+    "file": "drink-salted-caramel-latte.webp",
+    "width": 800,
+    "height": 534,
+    "bytes": 27590,
+    "source": "https://images.pexels.com/photos/20485617/pexels-photo-20485617.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "drink-latte",
+    "file": "drink-latte.webp",
+    "width": 800,
+    "height": 534,
+    "bytes": 42508,
+    "source": "https://images.pexels.com/photos/459489/pexels-photo-459489.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "drink-pour-over",
+    "file": "drink-pour-over.webp",
+    "width": 800,
+    "height": 1000,
+    "bytes": 48620,
+    "source": "https://images.pexels.com/photos/2616164/pexels-photo-2616164.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "drink-cold-brew",
+    "file": "drink-cold-brew.webp",
+    "width": 800,
+    "height": 800,
+    "bytes": 33634,
+    "source": "https://images.pexels.com/photos/16284351/pexels-photo-16284351.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "event-open-mic",
+    "file": "event-open-mic.webp",
+    "width": 800,
+    "height": 534,
+    "bytes": 17084,
+    "source": "https://images.pexels.com/photos/1745762/pexels-photo-1745762.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "event-cupping",
+    "file": "event-cupping.webp",
+    "width": 800,
+    "height": 1198,
+    "bytes": 58584,
+    "source": "https://images.pexels.com/photos/34505585/pexels-photo-34505585.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "about-roasting",
+    "file": "about-roasting.webp",
+    "width": 1200,
+    "height": 1800,
+    "bytes": 131036,
+    "source": "https://images.pexels.com/photos/31890552/pexels-photo-31890552.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "about-bar",
+    "file": "about-bar.webp",
+    "width": 1200,
+    "height": 1800,
+    "bytes": 230832,
+    "source": "https://images.pexels.com/photos/1855214/pexels-photo-1855214.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "about-pastries",
+    "file": "about-pastries.webp",
+    "width": 800,
+    "height": 1200,
+    "bytes": 134886,
+    "source": "https://images.pexels.com/photos/3341067/pexels-photo-3341067.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c01",
+    "file": "dish-c01.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 9746,
+    "source": "https://images.pexels.com/photos/22608957/pexels-photo-22608957.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c02",
+    "file": "dish-c02.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 11428,
+    "source": "https://images.pexels.com/photos/459489/pexels-photo-459489.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c03",
+    "file": "dish-c03.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 5308,
+    "source": "https://images.pexels.com/photos/4913342/pexels-photo-4913342.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c04",
+    "file": "dish-c04.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 8212,
+    "source": "https://images.pexels.com/photos/14119654/pexels-photo-14119654.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c05",
+    "file": "dish-c05.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 8472,
+    "source": "https://images.pexels.com/photos/20066366/pexels-photo-20066366.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c06",
+    "file": "dish-c06.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 2052,
+    "source": "https://images.pexels.com/photos/34452164/pexels-photo-34452164.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c07",
+    "file": "dish-c07.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 11100,
+    "source": "https://images.pexels.com/photos/2616164/pexels-photo-2616164.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c08",
+    "file": "dish-c08.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 8318,
+    "source": "https://images.pexels.com/photos/16284351/pexels-photo-16284351.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c09",
+    "file": "dish-c09.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 11706,
+    "source": "https://images.pexels.com/photos/9928234/pexels-photo-9928234.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-c10",
+    "file": "dish-c10.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 9934,
+    "source": "https://images.pexels.com/photos/20485617/pexels-photo-20485617.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d01",
+    "file": "dish-d01.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 15280,
+    "source": "https://images.pexels.com/photos/26838690/pexels-photo-26838690.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d02",
+    "file": "dish-d02.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 4812,
+    "source": "https://images.pexels.com/photos/19534470/pexels-photo-19534470.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d03",
+    "file": "dish-d03.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 12296,
+    "source": "https://images.pexels.com/photos/10733514/pexels-photo-10733514.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d04",
+    "file": "dish-d04.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 5930,
+    "source": "https://images.pexels.com/photos/6168373/pexels-photo-6168373.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d05",
+    "file": "dish-d05.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 7604,
+    "source": "https://images.pexels.com/photos/1359318/pexels-photo-1359318.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d06",
+    "file": "dish-d06.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 10046,
+    "source": "https://images.pexels.com/photos/35985224/pexels-photo-35985224.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d07",
+    "file": "dish-d07.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 15320,
+    "source": "https://images.pexels.com/photos/7491900/pexels-photo-7491900.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-d08",
+    "file": "dish-d08.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 11544,
+    "source": "https://images.pexels.com/photos/37325358/pexels-photo-37325358.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-l01",
+    "file": "dish-l01.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 11594,
+    "source": "https://images.pexels.com/photos/35926363/pexels-photo-35926363.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-l02",
+    "file": "dish-l02.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 18282,
+    "source": "https://images.pexels.com/photos/19938473/pexels-photo-19938473.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-l03",
+    "file": "dish-l03.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 10666,
+    "source": "https://images.pexels.com/photos/5555754/pexels-photo-5555754.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-l04",
+    "file": "dish-l04.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 14664,
+    "source": "https://images.pexels.com/photos/4730661/pexels-photo-4730661.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-l05",
+    "file": "dish-l05.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 10802,
+    "source": "https://images.pexels.com/photos/29625872/pexels-photo-29625872.jpeg",
+    "skipped": false
+  },
+  {
+    "name": "dish-l06",
+    "file": "dish-l06.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 9212,
+    "source": "https://images.pexels.com/photos/29172203/pexels-photo-29172203.jpeg",
+    "skipped": false
+  }
+]

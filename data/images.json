@@ -1,0 +1,206 @@
+{
+  "$comment": "網站使用的所有圖庫圖片（來源：Pexels，免費授權）。由 .claude/skills/web-images 處理成 WebP。",
+  "out": "public/images",
+  "defaults": {
+    "quality": 80
+  },
+  "images": [
+    {
+      "name": "hero-cafe",
+      "url": "https://images.pexels.com/photos/35518412/pexels-photo-35518412.jpeg",
+      "widths": [
+        960,
+        1920
+      ]
+    },
+    {
+      "name": "drink-salted-caramel-latte",
+      "url": "https://images.pexels.com/photos/20485617/pexels-photo-20485617.jpeg",
+      "width": 800
+    },
+    {
+      "name": "drink-latte",
+      "url": "https://images.pexels.com/photos/459489/pexels-photo-459489.jpeg",
+      "width": 800
+    },
+    {
+      "name": "drink-pour-over",
+      "url": "https://images.pexels.com/photos/2616164/pexels-photo-2616164.jpeg",
+      "width": 800
+    },
+    {
+      "name": "drink-cold-brew",
+      "url": "https://images.pexels.com/photos/16284351/pexels-photo-16284351.jpeg",
+      "width": 800
+    },
+    {
+      "name": "event-open-mic",
+      "url": "https://images.pexels.com/photos/1745762/pexels-photo-1745762.jpeg",
+      "width": 800
+    },
+    {
+      "name": "event-cupping",
+      "url": "https://images.pexels.com/photos/34505585/pexels-photo-34505585.jpeg",
+      "width": 800
+    },
+    {
+      "name": "about-roasting",
+      "url": "https://images.pexels.com/photos/31890552/pexels-photo-31890552.jpeg",
+      "width": 1200
+    },
+    {
+      "name": "about-bar",
+      "url": "https://images.pexels.com/photos/1855214/pexels-photo-1855214.jpeg",
+      "width": 1200
+    },
+    {
+      "name": "about-pastries",
+      "url": "https://images.pexels.com/photos/3341067/pexels-photo-3341067.jpeg",
+      "width": 800
+    },
+    {
+      "name": "dish-c01",
+      "url": "https://images.pexels.com/photos/22608957/pexels-photo-22608957.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c02",
+      "url": "https://images.pexels.com/photos/459489/pexels-photo-459489.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c03",
+      "url": "https://images.pexels.com/photos/4913342/pexels-photo-4913342.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c04",
+      "url": "https://images.pexels.com/photos/14119654/pexels-photo-14119654.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c05",
+      "url": "https://images.pexels.com/photos/20066366/pexels-photo-20066366.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c06",
+      "url": "https://images.pexels.com/photos/34452164/pexels-photo-34452164.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c07",
+      "url": "https://images.pexels.com/photos/2616164/pexels-photo-2616164.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c08",
+      "url": "https://images.pexels.com/photos/16284351/pexels-photo-16284351.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c09",
+      "url": "https://images.pexels.com/photos/9928234/pexels-photo-9928234.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-c10",
+      "url": "https://images.pexels.com/photos/20485617/pexels-photo-20485617.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d01",
+      "url": "https://images.pexels.com/photos/26838690/pexels-photo-26838690.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d02",
+      "url": "https://images.pexels.com/photos/19534470/pexels-photo-19534470.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d03",
+      "url": "https://images.pexels.com/photos/10733514/pexels-photo-10733514.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d04",
+      "url": "https://images.pexels.com/photos/6168373/pexels-photo-6168373.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d05",
+      "url": "https://images.pexels.com/photos/1359318/pexels-photo-1359318.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d06",
+      "url": "https://images.pexels.com/photos/35985224/pexels-photo-35985224.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d07",
+      "url": "https://images.pexels.com/photos/7491900/pexels-photo-7491900.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-d08",
+      "url": "https://images.pexels.com/photos/37325358/pexels-photo-37325358.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-l01",
+      "url": "https://images.pexels.com/photos/35926363/pexels-photo-35926363.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-l02",
+      "url": "https://images.pexels.com/photos/19938473/pexels-photo-19938473.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-l03",
+      "url": "https://images.pexels.com/photos/5555754/pexels-photo-5555754.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-l04",
+      "url": "https://images.pexels.com/photos/4730661/pexels-photo-4730661.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-l05",
+      "url": "https://images.pexels.com/photos/29625872/pexels-photo-29625872.jpeg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "dish-l06",
+      "url": "https://images.pexels.com/photos/29172203/pexels-photo-29172203.jpeg",
+      "width": 300,
+      "height": 300
+    }
+  ]
+}

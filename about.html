@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>關於 Great Labor</title>
+<meta name="claude:search" content="Great Labor 咖啡店的關於我們頁面，講述創辦人從五股工業區的電工轉行烘豆、開了一家社區咖啡店的故事，附上店的年表與三個經營理念。版面是大圖、置中的長文和照片。也可稱為品牌故事、創辦人介紹或 about us。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design/tokens.css">
+<link rel="stylesheet" href="design/components.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <nav class="site-nav__inner" aria-label="主要導覽">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9Z" fill="#7c2410"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17" stroke="#7c2410" stroke-width="2" fill="none"/><path d="M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3" stroke="#c9875f" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Great Labor 咖啡</span></a>
+    <ul class="site-nav__links">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="menu.html">菜單</a></li>
+      <li><a href="about.html" aria-current="page">關於我們</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm" href="#reserve" data-reserve>訂位</a>
+  </nav>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap about-hero">
+      <div>
+        <h1 class="t-display">一間給上工前、<br>下班後的咖啡店</h1>
+        <p class="t-body-lg">創辦人林子安在五股工業區當了十二年電工。他記得清晨六點半的工廠門口，大家手裡拿的都是三合一。Great Labor 想給這些人一杯更好的咖啡。</p>
+      </div>
+      <img src="public/images/about-roasting.webp" width="1200" height="1800" alt="剛烘好的咖啡豆從烘豆機中傾瀉而出，冒著熱氣">
+    </div>
+  </section>
+
+  <section class="section section--alt" style="padding-top:var(--space-16)">
+    <article class="story">
+      <h2 class="t-headline" style="margin-top:0">從配電盤到烘豆機</h2>
+      <p>子安在五股長大。二十歲退伍後，他跟著父親進了工業區，每天背著工具箱在廠房之間修配電盤。那幾年最期待的，是午休時跟同事蹲在鐵捲門邊，分一壺老闆從家裡帶來的濾掛咖啡。</p>
+      <p>三十歲那年，他在一次夜班後走進台北的一間小店，第一次喝到淺焙的衣索比亞。「原來咖啡會有花的味道。」他說那一口讓他愣了很久。之後每個週末，他都在家用一台二手的小烘豆機練習，烤焦過的豆子裝滿了三個鐵罐。</p>
+      <blockquote class="pull">我想開的不是很潮的店，是一間穿著工作服走進來也不會不好意思的店。</blockquote>
+      <p>2019 年，子安辭掉工作，把存款和父親退休前留下的工具一起搬進成泰路上一間舊機車行。吧台的層架是用工廠淘汰的角鋼做的，門口那盞燈是他自己接的線。店名 Great Labor，是想向每一個認真工作的人致敬，包括他的父親，也包括每天早上來買咖啡的你。</p>
+      <p>現在店裡每天早上七點就開始烤可頌和布朗尼，咖啡豆每週烘兩次。子安還是習慣在開店前把每台機器的螺絲檢查一遍。他說這是電工留下的老毛病，也是他對每一杯咖啡的承諾。</p>
+    </article>
+  </section>
+
+  <section class="section" style="padding-bottom:0">
+    <div class="photo-pair">
+      <img src="public/images/about-bar.webp" width="1200" height="1800" alt="溫暖燈光下的咖啡店吧台與陳列架" loading="lazy">
+      <img src="public/images/about-pastries.webp" width="800" height="1200" alt="烘焙坊架上各式剛出爐的麵包與糕點" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="timeline-h" style="margin-top:var(--section-pad)">
+    <div class="wrap">
+      <h2 class="t-headline" id="timeline-h" style="margin-bottom:var(--space-8)">一路走來</h2>
+      <ol class="timeline">
+        <li><b>2016</b><p>買下第一台二手烘豆機，週末在家練習烘豆。</p></li>
+        <li><b>2019</b><p>在五股成泰路開店，只有六張桌子和一台義式咖啡機。</p></li>
+        <li><b>2021</b><p>常客提議辦表演，每週五的開放麥克風之夜就此開始。</p></li>
+        <li><b>2023</b><p>加入午間輕食與週六品飲，廚房多了兩位夥伴。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="values-h">
+    <div class="wrap">
+      <h2 class="t-headline" id="values-h" style="margin-bottom:var(--space-8)">我們在意的事</h2>
+      <div class="values">
+        <div><h3>豆子自己烘</h3><p>每週一、四烘豆，只用三週內的豆子。單品豆標示產區與烘焙日期。</p></div>
+        <div><h3>糕點當天做</h3><p>每天早上現烤，賣完就沒了。隔天剩下的糕點會捐給附近的社區關懷據點。</p></div>
+        <div><h3>留一個位子</h3><p>不限時，不催單。帶筆電、帶孩子、帶狗來都可以，插座在靠窗那排。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-cta" aria-labelledby="cta-h">
+    <h2 id="cta-h">來店裡坐坐</h2>
+    <p>子安通常在吧台，歡迎找他聊豆子。</p>
+    <div class="btn-row"><a class="btn btn--primary btn--lg" href="#reserve" data-reserve>訂位</a></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div><h2>Great Labor 咖啡</h2><p>向每個認真工作的人，敬一杯好咖啡。</p></div>
+    <div><h2>地址</h2><p>新北市五股區成泰路一段 88 號</p><p>捷運蘆洲站轉乘公車約 15 分鐘</p></div>
+    <div><h2>聯絡</h2><p><a href="tel:+886222910000">(02) 2291-0000</a></p><p><a href="mailto:hello@greatlabor.example">hello@greatlabor.example</a></p></div>
+    <div><h2>網站</h2><p><a href="index.html">首頁</a></p><p><a href="menu.html">菜單</a></p><p><a href="#reserve" data-reserve>訂位</a></p></div>
+  </div>
+  <p class="site-footer__legal">創辦人姓名與故事為虛構；地址、電話與信箱為示範資料。照片來源：Pexels。</p>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

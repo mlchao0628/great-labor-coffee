@@ -1,0 +1,101 @@
+/* Prism 設計系統：元件樣式（需先載入 tokens.css） */
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: var(--type-body); letter-spacing: var(--ls-cjk); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img { max-width: 100%; display: block; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+/* ---- 字級工具 ---- */
+.t-display-xl { font: var(--type-display-xl); letter-spacing: var(--ls-display); margin: 0; }
+.t-display { font: var(--type-display); margin: 0; }
+.t-headline { font: var(--type-headline); margin: 0; }
+.t-title { font: var(--type-title); margin: 0; }
+.t-title-sm { font: var(--type-title-sm); margin: 0; }
+.t-body-lg { font: var(--type-body-lg); margin: 0; }
+.t-callout { font: var(--type-callout); }
+.t-caption { font: var(--type-caption); }
+.t-secondary { color: var(--ink-secondary); }
+
+/* ---- 版面 ---- */
+.section { padding-block: var(--section-pad); padding-inline: var(--gutter); }
+.section--alt { background: var(--bg-alt); }
+.wrap { max-width: var(--wide-max); margin-inline: auto; }
+.wrap--content { max-width: var(--content-max); margin-inline: auto; }
+
+/* ---- 1. 按鈕 ---- */
+.btn { display: inline-flex; align-items: center; justify-content: center; height: 40px; padding: 0 20px; border-radius: var(--radius-pill); border: 1px solid transparent; font: 400 17px/1 var(--font-sans); text-decoration: none; cursor: pointer; white-space: nowrap; transition: background-color var(--dur-fast) var(--ease-standard), color var(--dur-fast) var(--ease-standard); }
+.btn--sm { height: 32px; padding: 0 15px; font-size: 14px; }
+.btn--lg { height: 48px; padding: 0 28px; }
+.btn--primary { background: var(--action); color: var(--on-action); }
+.btn--primary:hover { background: var(--action-hover); }
+.btn--primary:active { background: var(--action-press); }
+.btn--secondary { background: transparent; color: var(--action); border-color: var(--action); }
+.btn--secondary:hover, .btn--secondary:active { background: var(--action); color: var(--on-action); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: .4; cursor: not-allowed; pointer-events: none; }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: center; }
+.link-more { color: var(--link); font: var(--type-callout); font-size: 17px; text-decoration: none; white-space: nowrap; }
+.link-more::after { content: " ›"; }
+.link-more:hover { text-decoration: underline; }
+
+/* ---- 2. 主視覺 ---- */
+.hero { text-align: center; padding: var(--space-12) var(--gutter) 0; overflow: hidden; }
+.hero--gray { background: var(--bg-alt); }
+.hero--sky { background: var(--gradient-sky); color: #1d1d1f; }
+.hero--sky .hero__title { color: #0b3d6b; }
+.hero__eyebrow { font: var(--type-caption); font-weight: 600; margin: 0 0 var(--space-1); }
+.hero__title { font: var(--type-display); margin: 0; }
+.hero__sub { font: var(--type-body-lg); margin: var(--space-2) 0 var(--space-4); }
+.hero__media { margin: var(--space-8) auto 0; display: flex; justify-content: center; align-items: flex-end; }
+.footnote { font: var(--type-caption); color: var(--ink-tertiary); margin: var(--space-3) 0 0; }
+
+/* ---- 3. 色塊拼貼 ---- */
+.mosaic { position: relative; display: grid; gap: var(--mosaic-gap); grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: clamp(120px, 14vw, 190px); background: var(--bg); }
+.mosaic__tile { display: grid; place-items: center; overflow: hidden; }
+.mosaic__tile--message { color: #fff; text-align: center; padding: var(--space-6); align-content: center; gap: var(--space-2); }
+.mosaic__tile--message p { margin: 0 0 var(--space-3); font: var(--type-callout); font-size: 15px; }
+.mosaic .media-control { position: absolute; top: 12px; right: 12px; }
+@media (max-width: 734px) {
+  .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 160px; }
+  .mosaic__tile { grid-column: auto !important; grid-row: auto !important; }
+  .mosaic__tile--message { grid-column: 1 / -1 !important; order: -1; min-height: 200px; }
+}
+
+/* ---- 4. 子導覽與 5. 標記 ---- */
+.subnav { display: flex; gap: var(--space-8); overflow-x: auto; scrollbar-width: none; padding: var(--space-6) 0; margin: 0; list-style: none; }
+.subnav a { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); min-width: 56px; color: var(--ink); text-decoration: none; font: var(--type-callout); white-space: nowrap; }
+.subnav__icon { height: 60px; display: flex; align-items: flex-end; }
+.subnav a:hover { color: var(--link); }
+.subnav a[aria-current="page"] span:not(.badge) { text-decoration: underline; text-underline-offset: 4px; }
+.badge { font: var(--type-caption); color: var(--badge-new); margin-top: -6px; }
+
+/* ---- 6. 區段標題 ---- */
+.section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--space-3) var(--space-6); margin-bottom: var(--space-8); }
+
+/* ---- 7. 產品卡 ---- */
+.card-rail { display: flex; gap: var(--tile-gap); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-6); scrollbar-width: none; }
+.product-card { flex: 0 0 clamp(280px, 26vw, 372px); aspect-ratio: 372 / 500; border-radius: var(--radius-xl); padding: var(--space-8); display: flex; flex-direction: column; overflow: hidden; scroll-snap-align: start; color: #1d1d1f; transition: transform var(--dur-base) var(--ease-standard), box-shadow var(--dur-base) var(--ease-standard); }
+.product-card:hover { transform: scale(1.01); box-shadow: var(--shadow-card-hover); }
+.product-card--carbon { background: var(--gradient-carbon); color: #f5f5f7; }
+.product-card--ice { background: var(--field-ice); }
+.product-card--silver { background: var(--gradient-silver); }
+.product-card__name { font: var(--type-title); margin: 0; }
+.product-card__line { font: var(--type-body); margin: var(--space-2) 0 var(--space-1); }
+.product-card__price { font: var(--type-callout); opacity: .8; margin: 0 0 var(--space-4); }
+.product-card .btn-row { justify-content: flex-start; }
+.product-card__media { margin-top: auto; display: flex; justify-content: center; align-items: flex-end; translate: 0 18%; }
+
+/* ---- 8. 媒體輪播 ---- */
+.gallery__track { display: flex; gap: var(--tile-gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; scroll-behavior: smooth; }
+.gallery__card { flex: 0 0 auto; height: clamp(220px, 24vw, 340px); aspect-ratio: 16 / 9; border-radius: var(--radius-lg); background: var(--surface); overflow: hidden; scroll-snap-align: center; position: relative; display: grid; place-items: end center; }
+.gallery__card--square { aspect-ratio: 1 / 1; }
+.gallery__caption { position: absolute; top: var(--space-4); left: var(--space-4); right: var(--space-4); font: var(--type-caption); font-size: 13px; color: #1d1d1f; margin: 0; }
+.gallery__controls { display: flex; align-items: center; justify-content: center; gap: var(--space-4); margin-top: var(--space-6); }
+.dots { display: flex; gap: var(--space-2); background: var(--surface-muted); padding: 14px 16px; border-radius: var(--radius-pill); }
+.dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: var(--radius-pill); background: var(--ink-tertiary); cursor: pointer; transition: width var(--dur-slow) var(--ease-standard), background-color var(--dur-slow); }
+.dots button[aria-current="true"] { width: 24px; background: var(--ink); }
+
+/* ---- 9. 播放控制 ---- */
+.media-control { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--surface-muted); color: var(--ink); display: grid; place-items: center; cursor: pointer; position: relative; }
+.media-control::before { content: ""; position: absolute; inset: -4px; }
+.media-control--on-dark { background: rgb(0 0 0 / .4); color: #fff; }
+.media-control svg { width: 14px; height: 14px; fill: currentColor; }

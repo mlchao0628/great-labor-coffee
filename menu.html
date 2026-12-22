@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Labor 菜單</title>
+<meta name="claude:search" content="Great Labor 咖啡店的菜單頁，像翻閱實體菜單一樣，分成咖啡、甜品、午餐輕食三頁，用分頁標籤或左右按鈕翻頁。每個品項附照片、編號、價格與說明，排在奶油色的紙張上。也可稱為餐廳菜單、menu book 或價目表。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design/tokens.css">
+<link rel="stylesheet" href="design/components.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <nav class="site-nav__inner" aria-label="主要導覽">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9Z" fill="#7c2410"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17" stroke="#7c2410" stroke-width="2" fill="none"/><path d="M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3" stroke="#c9875f" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Great Labor 咖啡</span></a>
+    <ul class="site-nav__links">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="menu.html" aria-current="page">菜單</a></li>
+      <li><a href="about.html">關於我們</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm" href="#reserve" data-reserve>訂位</a>
+  </nav>
+</header>
+
+<main class="section section--alt" style="padding-top:var(--space-12)">
+  <div class="wrap">
+    <div class="menu-intro">
+      <div>
+        <h1 class="t-display">菜單</h1>
+        <p>24 道品項，分成三頁。點上方的分類，或用頁尾的箭頭翻頁。</p>
+      </div>
+      <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="菜單分類"></div>
+    </div>
+    <div class="book">
+      <section class="page" id="menu-page" role="tabpanel" tabindex="-1"></section>
+    </div>
+    <p class="footnote">價格皆含稅，內用不收服務費。若對食材過敏，請在點餐時告訴我們。照片來源：Pexels，僅供參考，實際餐點以店內供應為準。</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div><h2>Great Labor 咖啡</h2><p>向每個認真工作的人，敬一杯好咖啡。</p></div>
+    <div><h2>地址</h2><p>新北市五股區成泰路一段 88 號</p><p>捷運蘆洲站轉乘公車約 15 分鐘</p></div>
+    <div><h2>聯絡</h2><p><a href="tel:+886222910000">(02) 2291-0000</a></p><p><a href="mailto:hello@greatlabor.example">hello@greatlabor.example</a></p></div>
+    <div><h2>網站</h2><p><a href="index.html">首頁</a></p><p><a href="about.html">關於我們</a></p><p><a href="#reserve" data-reserve>訂位</a></p></div>
+  </div>
+  <p class="site-footer__legal">地址、電話與信箱為示範資料。</p>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/menu.js"></script>
+</body>
+</html>

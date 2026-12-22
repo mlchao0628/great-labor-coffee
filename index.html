@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Labor 咖啡</title>
+<meta name="claude:search" content="五股區社區咖啡店 Great Labor 的首頁，以滿版店內照片作為主視覺，下方是最受歡迎的咖啡、每週活動日程和訂位按鈕。點擊訂位會開啟表單，填寫姓名、人數、日期與時間。也可稱為咖啡廳官網、餐廳網站或 cafe landing page。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design/tokens.css">
+<link rel="stylesheet" href="design/components.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <nav class="site-nav__inner" aria-label="主要導覽">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9Z" fill="#7c2410"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17" stroke="#7c2410" stroke-width="2" fill="none"/><path d="M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3" stroke="#c9875f" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Great Labor 咖啡</span></a>
+    <ul class="site-nav__links">
+      <li><a href="index.html" aria-current="page">首頁</a></li>
+      <li><a href="menu.html">菜單</a></li>
+      <li><a href="about.html">關於我們</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm" href="#reserve" data-reserve>訂位</a>
+  </nav>
+</header>
+
+<main>
+  <section class="photo-hero photo-hero--home" aria-label="歡迎">
+    <div class="photo-hero__body">
+      <div>
+        <h1 class="photo-hero__title">慢慢喝，<br>好好休息。</h1>
+        <p class="photo-hero__sub">五股巷口的社區咖啡店。每天現烤糕點、手工沖煮的精品咖啡，還有一份認真做的午餐。</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#reserve" data-reserve>訂位</a>
+          <a class="btn btn--secondary btn--on-dark" href="menu.html">看菜單</a>
+        </div>
+      </div>
+      <aside class="hours-card" aria-labelledby="hours-h">
+        <h2 id="hours-h">營業時間</h2>
+        <dl>
+          <dt>週一至週四</dt><dd>08:00–18:00</dd>
+          <dt>週五</dt><dd>08:00–22:00</dd>
+          <dt>週六、週日</dt><dd>08:30–18:00</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="popular-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="t-headline" id="popular-h">最多人點的四杯</h2>
+        <a class="link-more" href="menu.html">看完整菜單</a>
+      </div>
+      <div class="card-rail">
+        <article class="product-card drink-card">
+          <span class="badge drink-card__badge">店內人氣第一</span>
+          <h3 class="product-card__name">海鹽焦糖拿鐵</h3>
+          <p class="product-card__line">焦糖醬加上微鹹的海鹽奶蓋，甜而不膩。</p>
+          <p class="product-card__price">NT$150</p>
+          <div class="product-card__media"><img src="public/images/drink-salted-caramel-latte.webp" width="800" height="534" alt="玻璃杯裝的冰焦糖拿鐵與一瓶海鹽焦糖糖漿" loading="lazy"></div>
+        </article>
+        <article class="product-card drink-card">
+          <span class="badge drink-card__badge">每日現沖</span>
+          <h3 class="product-card__name">拿鐵</h3>
+          <p class="product-card__line">自家烘焙的配方豆，配上溫潤蒸奶。</p>
+          <p class="product-card__price">NT$120</p>
+          <div class="product-card__media"><img src="public/images/drink-latte.webp" width="800" height="534" alt="木桌上一杯拉了愛心拉花的拿鐵" loading="lazy"></div>
+        </article>
+        <article class="product-card drink-card">
+          <span class="badge drink-card__badge">本週單品</span>
+          <h3 class="product-card__name">手沖耶加雪菲</h3>
+          <p class="product-card__line">淺焙，喝得到花香與柑橘調。</p>
+          <p class="product-card__price">NT$180</p>
+          <div class="product-card__media"><img src="public/images/drink-pour-over.webp" width="800" height="1000" alt="以濾杯手沖咖啡的特寫" loading="lazy"></div>
+        </article>
+        <article class="product-card drink-card">
+          <span class="badge drink-card__badge">夏天首選</span>
+          <h3 class="product-card__name">冷萃咖啡</h3>
+          <p class="product-card__line">低溫浸泡 12 小時，順口、低酸。</p>
+          <p class="product-card__price">NT$130</p>
+          <div class="product-card__media"><img src="public/images/drink-cold-brew.webp" width="800" height="800" alt="將冷萃咖啡倒入水晶玻璃杯" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="events-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="t-headline" id="events-h">這幾週的活動</h2>
+        <a class="link-more" href="#reserve" data-reserve>預留座位</a>
+      </div>
+      <div class="events">
+        <article class="event">
+          <img src="public/images/event-open-mic.webp" width="800" height="534" alt="舞台上的麥克風，背景是溫暖的散景燈光" loading="lazy">
+          <div class="event__body">
+            <p class="event__when">每週五 19:30–21:30・免費入場</p>
+            <h3 class="t-title">開放麥克風之夜</h3>
+            <p>唱歌、讀詩、講脫口秀都可以，每人 10 分鐘。當天 19:00 起在吧台登記。</p>
+            <ul class="event__dates" data-event-dates="5,1170" aria-label="開放麥克風之夜的日期"></ul>
+          </div>
+        </article>
+        <article class="event">
+          <img src="public/images/event-cupping.webp" width="800" height="1198" alt="木桌上擺好的咖啡杯測杯具與湯匙" loading="lazy">
+          <div class="event__body">
+            <p class="event__when">每週六 10:00–11:30・每人 NT$350</p>
+            <h3 class="t-title">週六咖啡品飲</h3>
+            <p>烘豆師帶你杯測三支產區豆，學會分辨酸、甜、醇厚。附一包 100g 咖啡豆，限 8 位。</p>
+            <ul class="event__dates" data-event-dates="6,600" aria-label="週六咖啡品飲的日期"></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-cta" aria-labelledby="cta-h">
+    <h2 id="cta-h">留一張桌子給你</h2>
+    <p>週末和活動夜座位有限，先訂位比較安心。</p>
+    <a class="btn btn--primary btn--lg" href="#reserve" data-reserve>立即訂位</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div><h2>Great Labor 咖啡</h2><p>向每個認真工作的人，敬一杯好咖啡。</p></div>
+    <div><h2>地址</h2><p>新北市五股區成泰路一段 88 號</p><p>捷運蘆洲站轉乘公車約 15 分鐘</p></div>
+    <div><h2>聯絡</h2><p><a href="tel:+886222910000">(02) 2291-0000</a></p><p><a href="mailto:hello@greatlabor.example">hello@greatlabor.example</a></p></div>
+    <div><h2>網站</h2><p><a href="menu.html">菜單</a></p><p><a href="about.html">關於我們</a></p><p><a href="#reserve" data-reserve>訂位</a></p></div>
+  </div>
+  <p class="site-footer__legal">地址、電話與信箱為示範資料。照片來源：Pexels。</p>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

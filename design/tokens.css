@@ -1,0 +1,123 @@
+/* Prism 設計系統：CSS 設計權杖
+   與 tokens.json 一一對應。主題：根元素 data-theme="light" | "dark"，未設定時跟隨系統。 */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---- 基礎色 ---- */
+  --c-neutral-0: #ffffff;
+  --c-neutral-50: #fbfbfd;
+  --c-neutral-100: #f5f5f7;
+  --c-neutral-200: #e8e8ed;
+  --c-neutral-300: #d2d2d7;
+  --c-neutral-500: #86868b;
+  --c-neutral-600: #6e6e73;
+  --c-neutral-800: #333336;
+  --c-neutral-900: #1d1d1f;
+  --c-neutral-950: #161617;
+  --c-neutral-1000: #000000;
+  --c-blue-400: #2997ff;
+  --c-blue-500: #0077ed;
+  --c-blue-600: #0071e3;
+  --c-blue-700: #0066cc;
+  --c-blue-800: #006edb;
+  --c-orange-700: #b64400;
+
+  /* ---- 色塊（只做大面積背景） ---- */
+  --field-sky: #bde3f2;
+  --field-sky-fade: #eef6fa;
+  --field-ice: #b9dff0;
+  --field-peach: #f9a98f;
+  --field-apricot: #ffc4ad;
+  --field-cream: #fff6dc;
+  --field-butter: #ffe58a;
+  --field-marigold: #ffc845;
+  --field-tangerine: #ff6b2c;
+  --field-mahogany: #7c2410;
+  --gradient-sky: linear-gradient(180deg, var(--field-sky) 0%, var(--field-sky-fade) 100%);
+  --gradient-carbon: linear-gradient(180deg, #000 0%, #1d1d1f 100%);
+  --gradient-silver: linear-gradient(180deg, #e8e8ed 0%, #f5f5f7 100%);
+
+  /* ---- 語意色（亮 / 暗） ---- */
+  --bg: light-dark(var(--c-neutral-0), var(--c-neutral-1000));
+  --bg-alt: light-dark(var(--c-neutral-100), var(--c-neutral-950));
+  --surface: light-dark(var(--c-neutral-0), var(--c-neutral-900));
+  --surface-muted: light-dark(var(--c-neutral-200), var(--c-neutral-800));
+  --ink: light-dark(var(--c-neutral-900), #f5f5f7);
+  --ink-secondary: light-dark(var(--c-neutral-600), #a1a1a6);
+  --ink-tertiary: light-dark(var(--c-neutral-500), #86868b);
+  --border: light-dark(var(--c-neutral-300), #424245);
+  --divider: light-dark(var(--c-neutral-200), #333336);
+  --action: var(--c-blue-600);
+  --action-hover: var(--c-blue-500);
+  --action-press: var(--c-blue-800);
+  --on-action: #ffffff;
+  --link: light-dark(var(--c-blue-700), var(--c-blue-400));
+  --badge-new: light-dark(var(--c-orange-700), #ff791b);
+  --focus: light-dark(var(--c-blue-600), var(--c-blue-400));
+
+  /* ---- 字體 ---- */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* 字級：font 簡寫 = weight size/line-height；字距另設 */
+  --type-display-xl: 600 clamp(48px, 6vw, 80px)/1.05 var(--font-sans);
+  --type-display: 600 clamp(40px, 4.5vw, 56px)/1.07 var(--font-sans);
+  --type-headline: 700 clamp(32px, 3.4vw, 40px)/1.1 var(--font-sans);
+  --type-title: 600 28px/1.14 var(--font-sans);
+  --type-title-sm: 600 21px/1.19 var(--font-sans);
+  --type-body-lg: 400 21px/1.38 var(--font-sans);
+  --type-body: 400 17px/1.47 var(--font-sans);
+  --type-callout: 400 14px/1.43 var(--font-sans);
+  --type-caption: 400 12px/1.33 var(--font-sans);
+  --ls-display: -0.015em;
+  --ls-tight: -0.022em;
+  --ls-cjk: 0; /* 中文不加負字距 */
+
+  /* ---- 間距（4px 基準） ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-30: 120px;
+  --section-pad: clamp(48px, 8vw, 120px);
+
+  /* ---- 圓角 ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 28px;
+  --radius-pill: 980px;
+
+  /* ---- 陰影、動態 ---- */
+  --shadow-card-hover: 0 4px 24px rgb(0 0 0 / 0.1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 500ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.6, 1);
+  --ease-emphasized: cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  /* ---- 版面 ---- */
+  --content-max: 980px;
+  --wide-max: 1440px;
+  --gutter: max(16px, min(22px, 4vw));
+  --tile-gap: 12px;
+  --mosaic-gap: 6px;
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; --dur-slow: 0ms; }
+}
