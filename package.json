@@ -1,0 +1,14 @@
+{
+  "name": "great-labor-coffee",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:chat": "node scripts/build-chat.mjs"
+  },
+  "dependencies": {
+    "@n8n/chat": "^2.7.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
