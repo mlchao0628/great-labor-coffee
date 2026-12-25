@@ -9,7 +9,7 @@
 | 變體 | class | 底色 | 文字 / 框 | 用途 |
 |---|---|---|---|---|
 | 主要 | `.btn--primary` | `--action` | 白字 | 每個區塊最主要的行動，只放一顆 |
-| 次要 | `.btn--secondary` | 透明 | `--action` 字與 1px 框 | 放在主要按鈕右邊 |
+| 次要 | `.btn--secondary` | 透明 | `--action-text` 字與 1px 框 | 放在主要按鈕右邊 |
 | 文字連結 | `.link-more` | — | `--link`，結尾加 `›` | 區段標題右側、卡片底部 |
 
 | 尺寸 | 高 | 左右內距 | 字級 |
@@ -46,7 +46,7 @@
 - 變體：`.hero--gray`（底色 `--bg-alt`）、`.hero--sky`（底色 `--gradient-sky`，標題可改用深藍 `#0b3d6b`）。
 - 上方內距 `--space-12`。產品圖片與按鈕列相距 24–40px，貼齊區塊底緣，不留下方內距。
 - 可以在標題上方加一行 `caption` 大小的產品副名稱（參考 `information.png`）。
-- 可以在按鈕下方加一行 `caption` 價格註腳，顏色用 `--ink-tertiary`。
+- 可以在按鈕下方加一行 `caption` 價格註腳，顏色用 `--ink-secondary`。
 
 ---
 
@@ -120,7 +120,7 @@
 
 ## 10. 頁尾說明 `.footnote`
 
-- `caption` 字級，`--ink-tertiary` 顏色，放在主視覺按鈕下方或頁面最底部，用來放價格條件與法律說明。
+- `caption` 字級，`--ink-secondary` 顏色，放在主視覺按鈕下方或頁面最底部，用來放價格條件與法律說明。
 
 ---
 

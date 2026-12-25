@@ -33,16 +33,17 @@
 | `--surface-muted` | `#e8e8ed` | 次要卡片、分隔 |
 | `--border` | `#d2d2d7` | 輸入框、必要的細框 |
 | `--ink` | `#1d1d1f` | 主要文字（不用純黑） |
-| `--ink-secondary` | `#6e6e73` | 副標、說明 |
-| `--ink-tertiary` | `#86868b` | 註腳、停用 |
+| `--ink-secondary` | `#6e6e73` | 副標、說明、註腳 |
+| `--ink-tertiary` | `#86868b` | 停用、裝飾（對比不足，不用於說明文字） |
 
 ### 2.2 互動色
 
 | 權杖 | 色碼 | 用途 |
 |---|---|---|
-| `--action` | `#0071e3` | 實心按鈕、外框按鈕的框與字 |
-| `--action-hover` | `#0077ed` | hover |
-| `--action-press` | `#006edb` | pressed |
+| `--action` | `#0071e3` | 實心按鈕 |
+| `--action-hover` | `#006edb` | hover |
+| `--action-press` | `#0066cc` | pressed |
+| `--action-text` | `#0071e3`（暗色 `#2997ff`） | 外框按鈕的框與字 |
 | `--link` | `#0066cc`（暗色 `#2997ff`） | 文字連結 |
 | `--badge-new` | `#b64400` | 「全新」標記 |
 

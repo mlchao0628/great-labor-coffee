@@ -35,4 +35,24 @@ if (!webhookUrl) {
       },
     },
   });
+
+  /* 套件的開關是 div，補上鍵盤操作與無障礙名稱 */
+  const toggle = mount.querySelector(".chat-window-toggle");
+  const chatWindow = mount.querySelector(".chat-window");
+  if (toggle && chatWindow) {
+    toggle.setAttribute("role", "button");
+    toggle.tabIndex = 0;
+    const sync = () => {
+      const open = chatWindow.style.display !== "none";
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "關閉聊天" : "開啟聊天");
+    };
+    sync();
+    new MutationObserver(sync).observe(chatWindow, { attributes: true, attributeFilter: ["style"] });
+    toggle.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      e.preventDefault();
+      if (!e.repeat) toggle.click();
+    });
+  }
 }

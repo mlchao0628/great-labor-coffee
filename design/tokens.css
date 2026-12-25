@@ -47,13 +47,17 @@
   --ink-secondary: light-dark(var(--c-neutral-600), #a1a1a6);
   --ink-tertiary: light-dark(var(--c-neutral-500), #86868b);
   --border: light-dark(var(--c-neutral-300), #424245);
+  --border-control: var(--c-neutral-500); /* 輸入框外框，對比至少 3:1 */
   --divider: light-dark(var(--c-neutral-200), #333336);
   --action: var(--c-blue-600);
-  --action-hover: var(--c-blue-500);
-  --action-press: var(--c-blue-800);
+  --action-hover: var(--c-blue-800);
+  --action-press: var(--c-blue-700);
+  --action-text: light-dark(var(--c-blue-600), var(--c-blue-400)); /* 外框按鈕的字與框 */
   --on-action: #ffffff;
   --link: light-dark(var(--c-blue-700), var(--c-blue-400));
   --badge-new: light-dark(var(--c-orange-700), #ff791b);
+  --error: light-dark(#d70015, #ff6961);
+  --brand-mark: light-dark(var(--field-mahogany), #c9875f);
   --focus: light-dark(var(--c-blue-600), var(--c-blue-400));
 
   /* ---- 字體 ---- */

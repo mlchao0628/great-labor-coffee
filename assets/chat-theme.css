@@ -1,0 +1,89 @@
+/* Great Labor 咖啡：聊天視窗（@n8n/chat）外觀
+   所有聊天樣式集中在這裡，必須排在 assets/chat.css 後面載入。
+   優先覆寫 --chat--* 變數；只有套件沒有提供變數的地方才用選擇器。
+   視窗固定為亮色配色，因為套件沒有暗色版本。 */
+
+:root {
+  /* 共用 */
+  --chat--color--primary: var(--action);
+  --chat--color--primary-shade-50: var(--action-hover);
+  --chat--color--primary--shade-100: var(--action-press);
+  --chat--color--secondary: var(--action);
+  --chat--color-secondary-shade-50: var(--action-hover);
+  --chat--color-white: var(--c-neutral-0);
+  --chat--color-light: var(--c-neutral-100);
+  --chat--color-light-shade-50: var(--c-neutral-200);
+  --chat--color-light-shade-100: var(--c-neutral-300);
+  --chat--color-dark: var(--c-neutral-900);
+  --chat--color-disabled: var(--action);
+  --chat--color-typing: var(--c-neutral-600);
+  --chat--spacing: var(--space-4);
+  --chat--border-radius: var(--radius-lg);
+  --chat--transition-duration: var(--dur-fast);
+  --chat--font-family: var(--font-sans);
+  --chat--font-family--monospace: var(--font-sans);
+
+  /* 視窗 */
+  --chat--window--border-radius: var(--radius-xl);
+  --chat--header--padding: var(--space-5) var(--space-6);
+
+  /* 雙方訊息：藍色只給互動元素，所以訪客訊息用深色底 */
+  --chat--message--font-size: 17px;
+  --chat--message-line-height: 1.47;
+  --chat--message--padding: var(--space-3) var(--space-4);
+  --chat--message--user--background: var(--c-neutral-900);
+
+  /* 輸入框與送出按鈕 */
+  --chat--footer--padding: var(--space-3);
+  --chat--input--text-color: var(--c-neutral-900);
+  --chat--input--line-height: 1.47;
+  --chat--input--padding: var(--space-3);
+  --chat--input--border-radius: var(--radius-sm);
+  --chat--input--container--border: 1px solid var(--border-control);
+  --chat--input--container--border-radius: var(--radius-sm);
+  --chat--input--button--border-radius: 50%;
+  --chat--input--send--button--background-hover: var(--c-neutral-100);
+
+  /* 訊息裡的按鈕 */
+  --chat--button--font-size: 17px;
+  --chat--button--border-radius: var(--radius-pill);
+  --chat--button--color--primary: var(--on-action);
+  --chat--button--color--primary--hover: var(--on-action);
+  --chat--button--background--secondary: transparent;
+  --chat--button--color--secondary: var(--action-text);
+  --chat--button--border--secondary: 1px solid var(--action-text);
+  --chat--button--background--secondary--hover: var(--action);
+  --chat--button--color--secondary--hover: var(--on-action);
+  --chat--button--border--secondary--hover: 1px solid var(--action);
+}
+
+.chat-window-wrapper { color-scheme: light; }
+.n8n-chat { --font-weight--medium: var(--fw-semibold); } /* 網頁字型沒有載入 500 */
+
+/* ---- 聊天按鈕 ---- */
+.chat-window-toggle:focus-visible { outline-color: #fff; outline-offset: -6px; } /* 畫在藍色按鈕內側，頁面底色改變時仍看得清楚 */
+
+/* ---- 標題列 ---- */
+.chat-layout .chat-header { gap: var(--space-1); }
+.chat-layout .chat-header h1 { font: var(--type-title); margin: 0; }
+.chat-layout .chat-header p { font: var(--type-callout); margin: 0; }
+
+/* ---- 訊息 ---- */
+.chat-message.chat-message-from-bot { border-bottom-left-radius: var(--radius-sm); }
+.chat-message.chat-message-from-user { border-bottom-right-radius: var(--radius-sm); }
+.chat-message .n8n-markdown a { color: var(--link); font-weight: var(--fw-regular); }
+.chat-message.chat-message-from-user .n8n-markdown a { color: inherit; }
+.chat-message .n8n-markdown a:hover { text-decoration-thickness: 2px; }
+.chat-button { min-height: 44px; align-items: center; }
+.chat-button:focus { box-shadow: none; }
+.chat-button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+/* ---- 輸入框與送出按鈕 ---- */
+.chat-inputs:has(textarea:focus-visible) { outline: 2px solid var(--focus); outline-offset: 3px; } /* 套件移除了 textarea 的焦點框，改畫在外框上 */
+.chat-inputs textarea::placeholder { color: var(--ink-secondary); opacity: 1; }
+.chat-inputs .chat-input-send-button { flex: none; margin: 0; } /* 保持 50px 正圓，並與輸入文字對齊 */
+.chat-inputs .chat-input-send-button[disabled] { opacity: 0.4; cursor: not-allowed; }
+
+@media (prefers-reduced-motion: reduce) {
+  .chat-message-typing .chat-message-typing-circle.chat-message-typing-circle { animation: none; }
+}
